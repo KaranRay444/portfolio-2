@@ -117,17 +117,12 @@ footer h2 { font-size: clamp(64px, 10vw, 140px) }
 .spidey-scroll { position: absolute; inset: 0; transform-style: preserve-3d; }
 .character-model { perspective: 1200px; }
 .spidey-figure { position: absolute; inset: 0; transform-style: preserve-3d; will-change: transform; }
-.spidey-stage { position: absolute; left: 50%; top: 50%; translate: -50% -50%; width: min(50vw, 800px); aspect-ratio: 1280/714; pointer-events: auto; cursor: crosshair; touch-action: pan-y; }
-.spidey-float { position: absolute; inset: 0; border-radius: 28px; overflow: hidden; box-shadow: 0 40px 120px #000000aa, 0 0 0 1px #c7a8ff33; background: #b7bcc7; }
-.spidey-photo { position: absolute; left: 50%; top: -8.1%; height: 101%; width: auto; max-width: none; translate: -52% 0; object-fit: cover; }
-.spidey-mask { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; -webkit-mask-repeat: no-repeat; mask-repeat: no-repeat; }
-.spidey-web { position: absolute; width: min(34vw, 460px); top: -6%; left: 24%; opacity: .35; pointer-events: none; }
-.spidey-hint { position: absolute; left: 50%; bottom: -38px; translate: -50% 0; font-size: 11px; font-weight: 700; letter-spacing: .18em; text-transform: uppercase; color: var(--accent); white-space: nowrap; }
+.spidey-stage { position: absolute; left: 50%; top: 50%; translate: -50% -50%; width: min(50vw, 800px); aspect-ratio: 1280/714; touch-action: pan-y; }
+.spidey-mask { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; border-radius: 28px; box-shadow: 0 40px 120px #000000aa, 0 0 0 1px #c7a8ff33; }
 @media (max-width: 1024px) { .spidey-stage { width: min(72vw, 680px); } }
 @media (max-width: 800px) {
   .spidey-stage { width: 94vw; top: 46%; }
-  .spidey-hint { bottom: -30px; }
-  .character-model { mask-image: none; }
+    .character-model { mask-image: none; }
 }
 .contact-form { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin: 34px 0 10px; max-width: 760px; }
 .contact-form input, .contact-form textarea { background: #171221; border: 1px solid var(--line); border-radius: 14px; padding: 15px 17px; color: #f6f4fa; font: inherit; font-size: 16px; width: 100%; }

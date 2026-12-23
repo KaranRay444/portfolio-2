@@ -3,7 +3,6 @@ export const profile = {
   linkedin: "https://www.linkedin.com/in/karanray444/",
   github: "https://github.com/KaranRay444",
   website: "https://karanrajbhar.in",
-  resume: import.meta.env.BASE_URL + "Karan-Rajbhar-Resume.pdf",
 };
 
 export const skills = [

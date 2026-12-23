@@ -48,7 +48,6 @@ export default function Contact() {
       <a href={profile.github} target="_blank" rel="noreferrer">GitHub ↗</a>
       <a href={profile.linkedin} target="_blank" rel="noreferrer">LinkedIn ↗</a>
       <a href={profile.website} target="_blank" rel="noreferrer">Website ↗</a>
-      <a href={profile.resume} download>Download resume ↓</a>
     </div>
     <div className="credits">
       <span>© {new Date().getFullYear()} Karan Rajbhar</span>
